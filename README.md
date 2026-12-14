@@ -24,7 +24,7 @@ Motivation
 Measuring biomass by cutting, drying and weighing samples is slow and destructive. A model that estimates it from an image makes monitoring faster and repeatable. The task and data come from the CSIRO Image2Biomass Kaggle competition.
 Repository contents
 File	Description
-nagyhazi_sordinger.ipynb:	The complete pipeline: data download, preprocessing, training, evaluation
+nagyhazi_sordinger_final.ipynb:	The complete pipeline: data download, preprocessing, training, evaluation
 DL_documentation_Sordinger.pdf:	Project documentation
 README.md:	This file
 
